@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pulse Timer</string>
+    <string name="header_subtitle">Focus Studio</string>
+    <string name="tab_timer">Timer</string>
+    <string name="tab_presets">Routines</string>
+    <string name="status_ready">Ready</string>
+    <string name="status_running">In Flow</string>
+    <string name="status_paused">Paused</string>
+    <string name="status_completed">Session Complete</string>
+    <string name="action_start">Start</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_add_minute">+1m</string>
+    <string name="action_subtract_minute">-1m</string>
+    <string name="action_skip">Next</string>
+    <string name="preset_sprint_title">Quick Sprint</string>
+    <string name="preset_sprint_desc">High-energy 10-minute burst</string>
+    <string name="preset_focus_title">Deep Focus</string>
+    <string name="preset_focus_desc">Classic 25-minute flow block</string>
+    <string name="preset_marathon_title">Extended Block</string>
+    <string name="preset_marathon_desc">Uninterrupted 45-minute session</string>
+    <string name="preset_break_title">Reset Break</string>
+    <string name="preset_break_desc">5-minute recharge pause</string>
+    <string name="session_counter_label">Completed Today</string>
+    <string name="focus_minutes_label">Minutes Focused</string>
+    <string name="custom_duration_title">Custom Duration</string>
+    <string name="custom_duration_minutes_format">%1$d min</string>
+    <string name="cd_reset_timer">Reset timer</string>
+    <string name="cd_toggle_timer">Start or pause timer</string>
+    <string name="cd_add_minute">Add one minute</string>
+    <string name="cd_subtract_minute">Subtract one minute</string>
+    <string name="cd_toggle_theme">Switch light or dark theme</string>
+    <string name="cd_ambient_backdrop">Architectural ambient backdrop</string>
+    <string name="cd_select_preset">Select routine preset</string>
+</resources>
